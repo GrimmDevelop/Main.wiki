@@ -1,3 +1,4 @@
+* Prepare update to new Laravel version (5)
 * Briefe auffinden: **nach Nummer** sowie über Indexsuche, etwa Suche nach Nummer, Absender, Empfänger, Datum (= Code), Handschriften-Standort, wobei es möglich sein muss, auch den Anfang der jeweiligen Zeichenkette zu suchen, nicht immer den kompletten Begriff
 * **Bearbeiten vorhandener Felder**
 * **Eingaben in zuvor nicht belegte Felder (falls etwa eine Handschrift zu einem Brief gefunden wird, von dem wir vorher nur die gedruckte Fassung kannten)**
